@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8fafc">
+  <title>Warung POS</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f6fa;
+      color: #172033;
+      padding-bottom: 85px;
+    }
+
+    header {
+      background: #ffffff;
+      padding: 22px 18px;
+      border-bottom: 1px solid #e8eaf0;
+    }
+
+    header small {
+      color: #64748b;
+    }
+
+    header h1 {
+      font-size: 25px;
+      margin-top: 7px;
+    }
+
+    .container {
+      padding: 18px;
+    }
+
+    .welcome {
+      margin-bottom: 20px;
+    }
+
+    .welcome p {
+      color: #64748b;
+      margin-top: 6px;
+      font-size: 14px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .stat {
+      background: white;
+      padding: 17px;
+      border-radius: 15px;
+      border: 1px solid #e9edf3;
+    }
+
+    .stat small {
+      color: #64748b;
+    }
+
+    .stat h2 {
+      font-size: 21px;
+      margin-top: 12px;
+    }
+
+    .section-title {
+      font-size: 18px;
+      margin-bottom: 13px;
+    }
+
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .action {
+      background: white;
+      border: 1px solid #e9edf3;
+      padding: 20px 12px;
+      border-radius: 15px;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .action strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 7px;
+    }
+
+    .action span {
+      color: #64748b;
+      font-size: 12px;
+    }
+
+    .orange {
+      background: #f97316;
+      color: white;
+      border: none;
+    }
+
+    .orange span {
+      color: #ffedd5;
+    }
+
+    nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: white;
+      border-top: 1px solid #e5e7eb;
+      display: flex;
+      justify-content: space-around;
+      padding: 15px 5px;
+    }
+
+    nav button {
+      background: none;
+      border: none;
+      color: #64748b;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    nav button.active {
+      color: #f97316;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <small>WARUNG MANAGEMENT SYSTEM</small>
+    <h1>Warung POS 🛒</h1>
+  </header>
+
+  <main class="container">
+
+    <section class="welcome">
+      <h2>Dashboard</h2>
+      <p>Selamat datang! Kelola warung dengan mudah.</p>
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <small>Omzet Hari Ini</small>
+        <h2>Rp 0</h2>
+      </div>
+
+      <div class="stat">
+        <small>Keuntungan</small>
+        <h2>Rp 0</h2>
+      </div>
+
+      <div class="stat">
+        <small>Total Produk</small>
+        <h2>0</h2>
+      </div>
+
+      <div class="stat">
+        <small>Stok Menipis</small>
+        <h2>0</h2>
+      </div>
+    </section>
+
+    <h3 class="section-title">Menu Utama</h3>
+
+    <section class="actions">
+      <button class="action orange">
+        <strong>🛒 Kasir</strong>
+        <span>Mulai transaksi</span>
+      </button>
+
+      <button class="action">
+        <strong>📦 Produk</strong>
+        <span>Kelola barang</span>
+      </button>
+
+      <button class="action">
+        <strong>📊 Laporan</strong>
+        <span>Lihat keuangan</span>
+      </button>
+
+      <button class="action">
+        <strong>📝 Utang</strong>
+        <span>Kelola piutang</span>
+      </button>
+    </section>
+
+  </main>
+
+  <nav>
+    <button class="active">⌂<br>Home</button>
+    <button>▣<br>Kasir</button>
+    <button>▤<br>Produk</button>
+    <button>▥<br>Laporan</button>
+  </nav>
+
+</body>
+</html>
